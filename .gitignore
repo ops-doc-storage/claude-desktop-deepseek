@@ -1,0 +1,10 @@
+# 本地测试/临时文件
+*.bak
+*.bak-*
+*.tmp
+*.log
+*.user
+*.ps1.bak
+
+# 永远不要提交真实密钥
+**/deepseek-gateway-install.json

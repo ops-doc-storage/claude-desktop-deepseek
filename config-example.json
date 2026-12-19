@@ -1,0 +1,12 @@
+{
+  "deploymentMode": "3p",
+  "inferenceProvider": "gateway",
+  "inferenceGatewayBaseUrl": "https://api.deepseek.com/anthropic",
+  "inferenceGatewayApiKey": "sk-REPLACE_WITH_YOUR_KEY",
+  "inferenceGatewayAuthScheme": "bearer",
+  "inferenceModels": [
+    { "name": "claude-opus-4-7", "labelOverride": "DeepSeek V4 Pro" },
+    { "name": "claude-sonnet-4-6", "labelOverride": "DeepSeek Flash" }
+  ],
+  "modelDiscoveryEnabled": false
+}
